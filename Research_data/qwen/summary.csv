@@ -1,0 +1,13 @@
+adapter,method,target_weights,aggregate_relative_delta_error
+commonsense170k,lowrank_mean,112,0.274479868003921
+commonsense170k,naive_mean,112,0.2806836466097281
+commonsense170k,spec,112,0.0023798141947600705
+incidentbench,lowrank_mean,112,0.6463744773059278
+incidentbench,naive_mean,112,0.6408396208740301
+incidentbench,spec,112,0.005404315623332752
+navital_bay,lowrank_mean,112,2.348607188508126
+navital_bay,naive_mean,112,2.3695483498752385
+navital_bay,spec,112,0.020258385314994656
+stoploss,lowrank_mean,112,1.2434073033674042
+stoploss,naive_mean,112,1.2512530327300633
+stoploss,spec,112,0.011318416188282486

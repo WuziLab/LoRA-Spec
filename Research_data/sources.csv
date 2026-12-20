@@ -1,0 +1,23 @@
+appendix,kind,repository,revision,subset,url
+B.1,base,google/flan-t5-base,7bcac572ce56db69c1ea7c8af255c5d7c9672fc2,,https://huggingface.co/google/flan-t5-base/tree/7bcac572ce56db69c1ea7c8af255c5d7c9672fc2
+B.1,adapter,tanganke/flan-t5-base_glue-cola_lora-16,0e13ad90c5a1988c8d923d5c53feec9acbc4638c,,https://huggingface.co/tanganke/flan-t5-base_glue-cola_lora-16/tree/0e13ad90c5a1988c8d923d5c53feec9acbc4638c
+B.1,adapter,tanganke/flan-t5-base_glue-mnli_lora-16,32430b08553d1c6fad2a2cfdb9347cee4173f640,,https://huggingface.co/tanganke/flan-t5-base_glue-mnli_lora-16/tree/32430b08553d1c6fad2a2cfdb9347cee4173f640
+B.1,adapter,tanganke/flan-t5-base_glue-mrpc_lora-16,920cbe7dce030e04e09982c05ab5877a0e685fda,,https://huggingface.co/tanganke/flan-t5-base_glue-mrpc_lora-16/tree/920cbe7dce030e04e09982c05ab5877a0e685fda
+B.1,adapter,tanganke/flan-t5-base_glue-qnli_lora-16,2451671fb3980fcb7a33e8e575a7b175215b0814,,https://huggingface.co/tanganke/flan-t5-base_glue-qnli_lora-16/tree/2451671fb3980fcb7a33e8e575a7b175215b0814
+B.1,adapter,tanganke/flan-t5-base_glue-qqp_lora-16,c583b990e81bb0857019355cf1c8cf222b4b33ad,,https://huggingface.co/tanganke/flan-t5-base_glue-qqp_lora-16/tree/c583b990e81bb0857019355cf1c8cf222b4b33ad
+B.1,adapter,tanganke/flan-t5-base_glue-rte_lora-16,20a3b5ab481e5e0a2c5b636f245d3c77b570d32c,,https://huggingface.co/tanganke/flan-t5-base_glue-rte_lora-16/tree/20a3b5ab481e5e0a2c5b636f245d3c77b570d32c
+B.1,adapter,tanganke/flan-t5-base_glue-sst2_lora-16,84371dd4ce5228b8dacc57738c890bdd75305913,,https://huggingface.co/tanganke/flan-t5-base_glue-sst2_lora-16/tree/84371dd4ce5228b8dacc57738c890bdd75305913
+B.1,adapter,tanganke/flan-t5-base_glue-stsb_lora-16,30ec0ed89669148a8cb888a919bb999fb1753cc6,,https://huggingface.co/tanganke/flan-t5-base_glue-stsb_lora-16/tree/30ec0ed89669148a8cb888a919bb999fb1753cc6
+B.1,dataset,nyu-mll/glue,bcdcba79d07bc864c1c254ccfcedcce55bcc9a8c,cola mnli mrpc qnli qqp rte sst2 stsb,https://huggingface.co/datasets/nyu-mll/glue/tree/bcdcba79d07bc864c1c254ccfcedcce55bcc9a8c
+B.6,base,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,,https://huggingface.co/Qwen/Qwen2.5-7B-Instruct/tree/a09a35458c702b33eeacc393d103063234e8bc28
+B.6,adapter,TIGER-Lab/StopLoss-Qwen2.5-7B-Instruct,acceabf1d1ab6fc95b4d3058eeb6e9ac8d03b446,,https://huggingface.co/TIGER-Lab/StopLoss-Qwen2.5-7B-Instruct/tree/acceabf1d1ab6fc95b4d3058eeb6e9ac8d03b446
+B.6,adapter,LidaSafety/incidentbench-lora-qwen2.5-7b-incident-lt2025,958358adb5300a520cc8c4d986cb303d35fd38ff,,https://huggingface.co/LidaSafety/incidentbench-lora-qwen2.5-7b-incident-lt2025/tree/958358adb5300a520cc8c4d986cb303d35fd38ff
+B.6,adapter,NavitalLabs/navital-bay,0a1d51c91bcf847077c043676d746642eeeba391,,https://huggingface.co/NavitalLabs/navital-bay/tree/0a1d51c91bcf847077c043676d746642eeeba391
+B.6,adapter,tianzl66/Qwen2.5-7B-Instruct-CommonSense170K-LoRA,e86a0b68fe5b6b3a470b402231af3d4b809286ae,,https://huggingface.co/tianzl66/Qwen2.5-7B-Instruct-CommonSense170K-LoRA/tree/e86a0b68fe5b6b3a470b402231af3d4b809286ae
+B.6,dataset,Rowan/hellaswag,218ec52e09a7e7462a5400043bb9a69a41d06b76,,https://huggingface.co/datasets/Rowan/hellaswag/tree/218ec52e09a7e7462a5400043bb9a69a41d06b76
+B.6,dataset,zwhe99/commonsense_170k,0bb8db2aeb804406a1bec77e52f8fec5a4da4c3b,,https://huggingface.co/datasets/zwhe99/commonsense_170k/tree/0bb8db2aeb804406a1bec77e52f8fec5a4da4c3b
+B.8,base,openai/clip-vit-base-patch32,3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268,,https://huggingface.co/openai/clip-vit-base-patch32/tree/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268
+B.8,dataset,uoft-cs/cifar10,0b2714987fa478483af9968de7c934580d0bb9a2,,https://huggingface.co/datasets/uoft-cs/cifar10/tree/0b2714987fa478483af9968de7c934580d0bb9a2
+B.8,dataset,ufldl-stanford/svhn,f9e1717d73324ebbc1ece84267ccd80d0aca0690,cropped_digits,https://huggingface.co/datasets/ufldl-stanford/svhn/tree/f9e1717d73324ebbc1ece84267ccd80d0aca0690
+B.8,dataset,tanganke/gtsrb,ea889fff70dda7b09e94a4b207dded438deca549,,https://huggingface.co/datasets/tanganke/gtsrb/tree/ea889fff70dda7b09e94a4b207dded438deca549
+B.8,dataset,tanganke/eurosat,43750fc422c7fbd4289e2df3f7473617a5937acc,,https://huggingface.co/datasets/tanganke/eurosat/tree/43750fc422c7fbd4289e2df3f7473617a5937acc

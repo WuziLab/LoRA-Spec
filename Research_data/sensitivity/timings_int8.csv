@@ -1,0 +1,7 @@
+task_set,method,layers,total_seconds
+cola+mnli+sst2,sdt,72,212.77790436521173
+cola+mnli+sst2,spec,72,8.727066092193127
+cola+mnli+sst2,spec_als,72,15.491537183523178
+cola+mnli+mrpc+qnli+qqp+rte+sst2+stsb,sdt,72,614.5467994660139
+cola+mnli+mrpc+qnli+qqp+rte+sst2+stsb,spec,72,106.86754407547414
+cola+mnli+mrpc+qnli+qqp+rte+sst2+stsb,spec_als,72,125.0758590940386

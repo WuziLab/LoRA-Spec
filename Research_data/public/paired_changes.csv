@@ -1,0 +1,15 @@
+quant,first,second,task,n,first_only_agrees,second_only_agrees,net_gain
+int8_row,sdt_at_spec,sdt,cola,1043,0,0,0
+int8_row,spec,spec_als,cola,1043,0,0,0
+int8_row,sdt_at_spec,sdt,mnli,9815,4,25,21
+int8_row,spec,spec_als,mnli,9815,3,4,1
+int8_row,sdt_at_spec,sdt,mrpc,408,1,3,2
+int8_row,spec,spec_als,mrpc,408,0,1,1
+int8_row,sdt_at_spec,sdt,qnli,5463,2,10,8
+int8_row,spec,spec_als,qnli,5463,0,7,7
+int8_row,sdt_at_spec,sdt,qqp,40430,24,72,48
+int8_row,spec,spec_als,qqp,40430,9,29,20
+int8_row,sdt_at_spec,sdt,rte,277,0,1,1
+int8_row,spec,spec_als,rte,277,0,1,1
+int8_row,sdt_at_spec,sdt,sst2,872,0,1,1
+int8_row,spec,spec_als,sst2,872,0,1,1
