@@ -1,8 +1,7 @@
 # LoRA-Spec
 
 This repository contains the [research data and scripts](Research_data/) for
-*Recovering and reusing LoRA updates without the original base model* by
-Qingyuan Huang, Zhenlin Cheng and Kunchang Li.
+*Recovering and reusing LoRA updates without the original base model* 
 
 The [data guide](Research_data/README.md) explains how to verify the results
 and reproduce the six figures.
